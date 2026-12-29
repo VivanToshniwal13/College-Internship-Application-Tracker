@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internship Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Internship Application Tracker</h1>
+        <p>Manage your internship applications easily!</p>
+    </header>
+
+    <div class="container">
+
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Applications</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pending">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Accepted</h3>
+                <p id="accepted">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Rejected</h3>
+                <p id="rejected">0</p>
+            </div>
+        </div>
+
+        <h2>Add New Application</h2>
+
+        <form id="internshipForm">
+
+            <input type="text" id="company"
+                placeholder="Company Name" required>
+
+            <input type="text" id="role"
+                placeholder="Job Role" required>
+
+            <input type="text" id="contact"
+                placeholder="Recruiter Email / Contact">
+
+            <label>Application Deadline:</label>
+            <input type="date" id="deadline" required>
+
+            <label>Application Status:</label>
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="Applied">Applied</option>
+                <option value="Interview">Interview</option>
+                <option value="Accepted">Accepted</option>
+                <option value="Rejected">Rejected</option>
+            </select>
+
+            <button type="submit">Add Application</button>
+
+        </form>
+
+        <h2>My Applications</h2>
+
+        <input type="text" id="search"
+            placeholder="Search company..." />
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Role</th>
+                        <th>Contact</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="applicationList">
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
